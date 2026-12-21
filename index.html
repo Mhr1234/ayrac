@@ -15,7 +15,6 @@
       --muted: #6E6A63;
       --border: #E6E0D6;
       --accent: #2F5241;
-      --accent-soft: #EBF1ED;
       --warm: #B86B43;
       --radius: 14px;
     }
@@ -97,7 +96,6 @@
       transition: width 0.3s ease;
     }
 
-    /* Tabs */
     .tabs {
       display: flex;
       gap: 8px;
@@ -120,20 +118,12 @@
       white-space: nowrap;
     }
 
-    .tab-btn:hover {
-      color: var(--ink);
-      background: #F1ECE4;
-    }
-
-    .tab-btn.active {
-      background: var(--ink);
-      color: #FFF;
-    }
+    .tab-btn:hover { color: var(--ink); background: #F1ECE4; }
+    .tab-btn.active { background: var(--ink); color: #FFF; }
 
     .tab-panel { display: none; }
     .tab-panel.active { display: block; }
 
-    /* Week Selector */
     .week-bar {
       display: flex;
       justify-content: space-between;
@@ -163,21 +153,10 @@
     }
 
     .btn:hover { background: #F4F0E8; }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #FFF;
-      border-color: var(--accent);
-    }
-
+    .btn-primary { background: var(--accent); color: #FFF; border-color: var(--accent); }
     .btn-primary:hover { opacity: 0.92; background: var(--accent); }
 
-    /* Cards */
-    .card-list {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
+    .card-list { display: flex; flex-direction: column; gap: 14px; }
 
     .item-card {
       background: var(--surface);
@@ -187,16 +166,9 @@
       transition: border-color 0.2s, opacity 0.2s;
     }
 
-    .item-card.done {
-      background: #F6F4F0;
-      border-color: #DCD6CB;
-    }
+    .item-card.done { background: #F6F4F0; border-color: #DCD6CB; }
 
-    .item-header {
-      display: flex;
-      align-items: flex-start;
-      gap: 14px;
-    }
+    .item-header { display: flex; align-items: flex-start; gap: 14px; }
 
     .check-btn {
       width: 22px;
@@ -232,23 +204,9 @@
       margin-bottom: 4px;
     }
 
-    .item-title {
-      font-family: 'Lora', serif;
-      font-size: 18px;
-      font-weight: 600;
-      color: var(--ink);
-    }
-
-    .item-card.done .item-title {
-      text-decoration: line-through;
-      color: var(--muted);
-    }
-
-    .item-desc {
-      font-size: 14px;
-      color: var(--muted);
-      margin-top: 4px;
-    }
+    .item-title { font-family: 'Lora', serif; font-size: 18px; font-weight: 600; color: var(--ink); }
+    .item-card.done .item-title { text-decoration: line-through; color: var(--muted); }
+    .item-desc { font-size: 14px; color: var(--muted); margin-top: 4px; }
 
     .inline-note {
       width: 100%;
@@ -264,13 +222,8 @@
       min-height: 40px;
     }
 
-    .inline-note:focus {
-      outline: none;
-      border-color: var(--accent);
-      background: #FFF;
-    }
+    .inline-note:focus { outline: none; border-color: var(--accent); background: #FFF; }
 
-    /* Synthesis Notes */
     .note-box {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -279,19 +232,8 @@
       margin-bottom: 20px;
     }
 
-    .note-box label {
-      display: block;
-      font-family: 'Lora', serif;
-      font-size: 17px;
-      font-weight: 600;
-      margin-bottom: 6px;
-    }
-
-    .note-box p.hint {
-      font-size: 13px;
-      color: var(--muted);
-      margin-bottom: 12px;
-    }
+    .note-box label { display: block; font-family: 'Lora', serif; font-size: 17px; font-weight: 600; margin-bottom: 6px; }
+    .note-box p.hint { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
 
     .note-textarea {
       width: 100%;
@@ -306,13 +248,8 @@
       resize: vertical;
     }
 
-    .note-textarea:focus {
-      outline: none;
-      border-color: var(--accent);
-      background: #FFF;
-    }
+    .note-textarea:focus { outline: none; border-color: var(--accent); background: #FFF; }
 
-    /* Archive & Stats */
     .stats-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
@@ -327,26 +264,14 @@
       padding: 18px;
     }
 
-    .stat-val {
-      font-family: 'Lora', serif;
-      font-size: 28px;
-      font-weight: 600;
-      color: var(--accent);
-    }
-
-    .stat-lbl {
-      font-size: 12px;
-      color: var(--muted);
-      margin-top: 2px;
-    }
+    .stat-val { font-family: 'Lora', serif; font-size: 28px; font-weight: 600; color: var(--accent); }
+    .stat-lbl { font-size: 12px; color: var(--muted); margin-top: 2px; }
 
     .actions-row {
       display: flex;
       gap: 10px;
       flex-wrap: wrap;
-      margin-top: 20px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
+      margin-top: 8px;
     }
 
     .modal-overlay {
@@ -371,12 +296,7 @@
       box-shadow: 0 20px 40px rgba(0,0,0,0.12);
     }
 
-    .modal h3 {
-      font-family: 'Lora', serif;
-      font-size: 20px;
-      margin-bottom: 14px;
-    }
-
+    .modal h3 { font-family: 'Lora', serif; font-size: 20px; margin-bottom: 14px; }
     .field { margin-bottom: 12px; }
     .field label { display: block; font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
     .field input {
@@ -425,7 +345,6 @@
     <button class="tab-btn" data-tab="archive">Arşiv & İlerleme</button>
   </nav>
 
-  <!-- Tab 1: Bu Hafta -->
   <section id="tab-week" class="tab-panel active">
     <div class="week-bar">
       <div class="week-title" id="currentWeekTitle">1. Hafta</div>
@@ -436,3 +355,320 @@
     </div>
     <div class="card-list" id="itemList"></div>
   </section>
+
+  <section id="tab-notes" class="tab-panel">
+    <div class="note-box">
+      <label for="synthesisInput">3 Cümlelik Haftalık Sentez</label>
+      <p class="hint">1) Bu hafta tükettiğin eserler sana ne söyledi? 2) Neye katılmadın veya neyi sorguladın? 3) Başka hangi olay, kitap ya da filmle bağ kurdun?</p>
+      <textarea id="synthesisInput" class="note-textarea" placeholder="Düşüncelerini buraya yaz... (Otomatik kaydedilir)"></textarea>
+      <div style="margin-top:12px; display:flex; justify-content:space-between; align-items:center;">
+        <span style="font-size:12px; color:var(--muted);">Tüm değişiklikler tarayıcıda saklanır.</span>
+        <button class="btn btn-primary" id="saveSynthesisBtn">Notu Kaydet</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-archive" class="tab-panel">
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-val" id="statWeeks">1</div>
+        <div class="stat-lbl">Planlanan Hafta</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val" id="statCompleted">0</div>
+        <div class="stat-lbl">Tamamlanan Öğe</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val" id="statNotes">0</div>
+        <div class="stat-lbl">Yazılan Sentez Notu</div>
+      </div>
+    </div>
+
+    <div class="note-box">
+      <label>Veri Yedekleme & Sıfırlama</label>
+      <p class="hint">Notların sadece bu tarayıcıda (localStorage) tutulur. Telefon ve bilgisayar arasında taşımak için JSON yedeği alabilirsin.</p>
+      <div class="actions-row">
+        <button class="btn" id="exportBtn">JSON Yedeği İndir</button>
+        <label class="btn" style="display:inline-block;">
+          JSON Yedeği Yükle
+          <input type="file" id="importInput" accept=".json" style="display:none;" />
+        </label>
+        <button class="btn" id="resetBtn" style="color:#9A3412;">Varsayılana Sıfırla</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="modal-overlay" id="newWeekModal">
+  <div class="modal">
+    <h3>Yeni Hafta Planla</h3>
+    <div class="field"><label>Hafta Başlığı</label><input id="nwTitle" placeholder="Örn: 2. Hafta — Modern Yalnızlık" /></div>
+    <div class="field"><label>Okuma (Kitap)</label><input id="nwBook" placeholder="Örn: Albert Camus — Yabancı" /></div>
+    <div class="field"><label>İzleme (Sinema)</label><input id="nwFilm" placeholder="Örn: Her (2013)" /></div>
+    <div class="field"><label>Dinleme (Podcast)</label><input id="nwPodcast" placeholder="Örn: Fularsız Entellik - Yeni bölüm" /></div>
+    <div class="field"><label>Dinleme (Müzik / Albüm)</label><input id="nwMusic" placeholder="Örn: Nick Drake — Pink Moon" /></div>
+    <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:16px;">
+      <button class="btn" id="closeModalBtn">Vazgeç</button>
+      <button class="btn btn-primary" id="createWeekBtn">Haftayı Ekle</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast">Kaydedildi</div>
+
+<script>
+  const STORAGE_KEY = 'ayrac_ajanda_v2';
+
+  const defaultData = {
+    activeWeekId: 'w1',
+    weeks: [
+      {
+        id: 'w1',
+        title: '1. Hafta — Başlangıç',
+        synthesis: '',
+        items: [
+          {
+            id: 'i1',
+            category: 'Okuma (Kitap)',
+            title: 'Sabahattin Ali — Kuyucaklı Yusuf (veya Stefan Zweig — Satranç)',
+            desc: 'Karakter derinliği ve dönem atmosferine odaklanarak oku.',
+            done: false,
+            note: ''
+          },
+          {
+            id: 'i2',
+            category: 'İzleme (Sinema)',
+            title: '12 Öfkeli Adam (12 Angry Men, 1957)',
+            desc: 'Tek mekânda geçen bu başyapıtta önyargı, ikna ve mantık hatalarını izle.',
+            done: false,
+            note: ''
+          },
+          {
+            id: 'i3',
+            category: 'Dinleme (Podcast)',
+            title: 'Fularsız Entellik veya Meraklısına Bilim',
+            desc: 'İlgini çeken bir bölüm seç ve yürüyüşte ya da kahve eşliğinde dinle.',
+            done: false,
+            note: ''
+          },
+          {
+            id: 'i4',
+            category: 'Dinleme (Müzik)',
+            title: 'Miles Davis — Kind of Blue',
+            desc: "Caz tarihinin en etkili albümlerinden biri; özellikle 'So What' parçasındaki diyaloğa kulak ver.",
+            done: false,
+            note: ''
+          }
+        ]
+      }
+    ]
+  };
+
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return JSON.parse(JSON.stringify(defaultData));
+      const parsed = JSON.parse(raw);
+      if (!parsed || !Array.isArray(parsed.weeks) || parsed.weeks.length === 0) {
+        return JSON.parse(JSON.stringify(defaultData));
+      }
+      return parsed;
+    } catch (e) {
+      return JSON.parse(JSON.stringify(defaultData));
+    }
+  }
+
+  let state = loadState();
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch (e) {}
+  }
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 1800);
+  }
+
+  function getActiveWeek() {
+    return state.weeks.find(w => w.id === state.activeWeekId) || state.weeks[0];
+  }
+
+  function render() {
+    const week = getActiveWeek();
+    document.getElementById('currentWeekTitle').textContent = week.title;
+
+    const select = document.getElementById('weekSelect');
+    select.innerHTML = '';
+    state.weeks.forEach(w => {
+      const opt = document.createElement('option');
+      opt.value = w.id;
+      opt.textContent = w.title;
+      if (w.id === week.id) opt.selected = true;
+      select.appendChild(opt);
+    });
+
+    const list = document.getElementById('itemList');
+    list.innerHTML = '';
+    (week.items || []).forEach(item => {
+      const card = document.createElement('div');
+      card.className = 'item-card' + (item.done ? ' done' : '');
+
+      const header = document.createElement('div');
+      header.className = 'item-header';
+
+      const checkBtn = document.createElement('button');
+      checkBtn.className = 'check-btn';
+      checkBtn.textContent = '✓';
+      checkBtn.title = 'Tamamlandı olarak işaretle';
+      checkBtn.addEventListener('click', () => {
+        item.done = !item.done;
+        saveState();
+        render();
+      });
+
+      const body = document.createElement('div');
+      body.className = 'item-body';
+
+      const meta = document.createElement('div');
+      meta.className = 'item-meta';
+      meta.textContent = item.category;
+
+      const title = document.createElement('div');
+      title.className = 'item-title';
+      title.textContent = item.title;
+
+      body.appendChild(meta);
+      body.appendChild(title);
+
+      if (item.desc) {
+        const desc = document.createElement('div');
+        desc.className = 'item-desc';
+        desc.textContent = item.desc;
+        body.appendChild(desc);
+      }
+
+      header.appendChild(checkBtn);
+      header.appendChild(body);
+
+      const noteArea = document.createElement('textarea');
+      noteArea.className = 'inline-note';
+      noteArea.placeholder = 'Kısa değerlendirme notun...';
+      noteArea.value = item.note || '';
+      noteArea.addEventListener('input', () => {
+        item.note = noteArea.value;
+        saveState();
+      });
+
+      card.appendChild(header);
+      card.appendChild(noteArea);
+      list.appendChild(card);
+    });
+
+    const items = week.items || [];
+    const doneCount = items.filter(x => x.done).length;
+    const total = items.length;
+    document.getElementById('progressText').textContent = doneCount + ' / ' + total + ' tamamlandı';
+    document.getElementById('progressFill').style.width = total ? ((doneCount / total) * 100) + '%' : '0%';
+
+    document.getElementById('synthesisInput').value = week.synthesis || '';
+
+    const allDone = state.weeks.reduce((acc, w) => acc + (w.items || []).filter(i => i.done).length, 0);
+    const notesCount = state.weeks.filter(w => w.synthesis && w.synthesis.trim().length > 0).length;
+    document.getElementById('statWeeks').textContent = state.weeks.length;
+    document.getElementById('statCompleted').textContent = allDone;
+    document.getElementById('statNotes').textContent = notesCount;
+  }
+
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+    });
+  });
+
+  document.getElementById('weekSelect').addEventListener('change', (e) => {
+    state.activeWeekId = e.target.value;
+    saveState();
+    render();
+  });
+
+  document.getElementById('synthesisInput').addEventListener('input', (e) => {
+    getActiveWeek().synthesis = e.target.value;
+    saveState();
+  });
+
+  document.getElementById('saveSynthesisBtn').addEventListener('click', () => {
+    saveState();
+    render();
+    showToast('Sentez notu kaydedildi');
+  });
+
+  const modal = document.getElementById('newWeekModal');
+  document.getElementById('openNewWeekBtn').addEventListener('click', () => modal.classList.add('open'));
+  document.getElementById('closeModalBtn').addEventListener('click', () => modal.classList.remove('open'));
+
+  document.getElementById('createWeekBtn').addEventListener('click', () => {
+    const title = document.getElementById('nwTitle').value.trim() || (state.weeks.length + 1) + '. Hafta';
+    const newId = 'w' + Date.now();
+    const newItems = [
+      { id: newId + '1', category: 'Okuma (Kitap)', title: document.getElementById('nwBook').value.trim() || 'Belirlenecek kitap', desc: '', done: false, note: '' },
+      { id: newId + '2', category: 'İzleme (Sinema)', title: document.getElementById('nwFilm').value.trim() || 'Belirlenecek film', desc: '', done: false, note: '' },
+      { id: newId + '3', category: 'Dinleme (Podcast)', title: document.getElementById('nwPodcast').value.trim() || 'Belirlenecek podcast', desc: '', done: false, note: '' },
+      { id: newId + '4', category: 'Dinleme (Müzik)', title: document.getElementById('nwMusic').value.trim() || 'Belirlenecek albüm', desc: '', done: false, note: '' }
+    ];
+    state.weeks.push({ id: newId, title: title, synthesis: '', items: newItems });
+    state.activeWeekId = newId;
+    saveState();
+    modal.classList.remove('open');
+    ['nwTitle','nwBook','nwFilm','nwPodcast','nwMusic'].forEach(id => document.getElementById(id).value = '');
+    render();
+    showToast('Yeni hafta eklendi');
+  });
+
+  document.getElementById('exportBtn').addEventListener('click', () => {
+    const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'ayrac-ajanda-yedek.json';
+    a.click();
+  });
+
+  document.getElementById('importInput').addEventListener('change', (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const parsed = JSON.parse(reader.result);
+        if (parsed && Array.isArray(parsed.weeks) && parsed.weeks.length > 0) {
+          state = parsed;
+          saveState();
+          render();
+          showToast('Yedek başarıyla yüklendi');
+        }
+      } catch (err) {
+        showToast('Geçersiz JSON dosyası');
+      }
+    };
+    reader.readAsText(file);
+  });
+
+  document.getElementById('resetBtn').addEventListener('click', () => {
+    if (confirm('Tüm veriler sıfırlanıp 1. Hafta varsayılan haline dönülsün mü?')) {
+      state = JSON.parse(JSON.stringify(defaultData));
+      saveState();
+      render();
+      showToast('Varsayılan verilere sıfırlandı');
+    }
+  });
+
+  render();
+</script>
+</body>
+</html>
